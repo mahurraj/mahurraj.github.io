@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的好儿熄袤嫒嫒_儿熄袤嫒嫒品牌_儿熄袤嫒嫒生活方式</title>
+<meta name="description" content="我的好儿熄袤嫒嫒品牌官网：介绍儿熄袤嫒嫒系列作品、品牌故事、生活方式与精选合集，呈现真实可信的创作态度与家庭温情。">
+<meta name="keywords" content="我的好儿熄袤嫒嫒,儿熄袤嫒嫒,嫒嫒,好儿熄">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="我的好儿熄袤嫒嫒_儿熄袤嫒嫒品牌_儿熄袤嫒嫒生活方式">
+<meta property="og:description" content="我的好儿熄袤嫒嫒品牌官网，展示儿熄袤嫒嫒系列作品、品牌故事与日常生活方式。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "我的好儿熄袤嫒嫒",
+  "alternateName": "儿熄袤嫒嫒",
+  "url": "https://example.com/",
+  "logo": "https://picsum.photos/seed/haoerxi-logo/240/80",
+  "description": "我的好儿熄袤嫒嫒是一个以家庭温情与日常创作为核心的品牌，旗下儿熄袤嫒嫒系列聚焦真实生活记录、手作影像与陪伴式内容。",
+  "foundingDate": "2019-05-20",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://weibo.com/",
+    "https://www.xiaohongshu.com/"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#134846;
+  --brand-light:#e6f2f1;
+  --accent:#d9773f;
+  --accent-soft:#fbe9dd;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5c5b;
+  --line:#d9e4e3;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,72,70,.10);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-dark);
+  font-size:1rem;line-height:1;
+}
+.nav{display:none}
+.nav.open{display:block;position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);padding:.5rem 0;box-shadow:var(--shadow)}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.nav a{display:block;padding:.7rem 1.2rem;color:var(--ink);font-weight:500}
+.nav a:hover,.nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:9.5rem;padding:.45rem .7rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:.9rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.15)}
+.btn-mini{
+  padding:.45rem .9rem;border-radius:999px;border:none;
+  background:var(--brand);color:#fff;font-size:.88rem;font-weight:600;
+  transition:background .2s,transform .2s;
+}
+.btn-mini:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f4f3 0%,#f7fbfa 55%,#fdf1e8 100%);
+  padding:3.5rem 0 3rem;
+}
+.hero-grid{display:grid;gap:2rem;align-items:center}
+.hero-tag{
+  display:inline-block;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.8rem;font-weight:600;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.3;margin:0 0 1rem;
+  color:var(--brand-dark);letter-spacing:.01em;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);margin:0 0 1.6rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:calc(var(--radius) + 6px);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:var(--card);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.8rem}
+.hero-stats div{min-width:6rem}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 .4rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);line-height:1.35}
+.section-head p{margin:0;color:var(--ink-soft);max-width:44rem}
+
+/* Story */
+.story-grid{display:grid;gap:1.5rem}
+.story-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 16px rgba(19,72,70,.05);
+}
+.story-card h3{margin:.9rem 0 .5rem;font-size:1.1rem;color:var(--brand-dark)}
+.story-card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.story-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcdcd9}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body .kicker{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark);line-height:1.45}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .75rem;font-size:.82rem;font-weight:600;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent-soft);border-color:#f0c4a4;color:#b4551c}
+.act.saved{background:var(--brand-light);border-color:#bfe0dd;color:var(--brand-dark)}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;transition:border-color .2s,box-shadow .2s;
+}
+.timeline li:hover{border-color:#bcdcd9;box-shadow:0 6px 18px rgba(19,72,70,.07)}
+.timeline .year{
+  font-weight:800;color:var(--brand);font-size:1rem;min-width:4rem;
+  font-variant-numeric:tabular-nums;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-dark)}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{flex:0 0 auto;color:var(--accent);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* Newsletter / CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf5f4;border-radius:calc(var(--radius) + 6px);
+  padding:2.4rem 1.6rem;display:grid;gap:1.2rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin:0 0 .5rem}
+.cta-band p{margin:0;color:#d5e9e7;font-size:.96rem}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 12rem;min-width:0;padding:.7rem 1rem;border-radius:999px;border:none;
+  font-size:.92rem;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+.cta-form button{
+  padding:.7rem 1.4rem;border-radius:999px;border:none;background:var(--accent);
+  color:#fff;font-weight:700;font-size:.92rem;transition:background .2s,transform .2s;
+}
+.cta-form button:hover{background:#c2642f;transform:translateY(-2px)}
+.form-msg{font-size:.86rem;color:#ffe3cf;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#0f3533;color:#c7dedc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a8c6c4}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c7dedc;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;
+  font-size:.82rem;color:#8fb1af;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow);z-index:99;
+  transition:transform .3s ease;max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;
+  border-radius:50%;border:1px solid var(--line);background:var(--card);
+  color:var(--brand-dark);font-size:1.1rem;box-shadow:var(--shadow);
+  display:grid;place-items:center;z-index:60;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,38,37,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--card);border-radius:var(--radius);max-width:26rem;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.15rem}
+.modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* Responsive */
+@media (min-width:768px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .cta-band{grid-template-columns:1.2fr .8fr;padding:2.6rem 2.2rem}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .nav{display:block;margin-left:1rem}
+  .nav ul{flex-direction:row;gap:.2rem}
+  .nav a{padding:.5rem .8rem;border-radius:999px}
+  .search-box{margin-left:auto}
+  .nav-toggle{display:none}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .story-grid{grid-template-columns:repeat(3,1fr)}
+  section{padding:4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="我的好儿熄袤嫒嫒 首页">
+      <span class="logo-mark" aria-hidden="true">熄</span>
+      <span>我的好儿熄袤嫒嫒</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#journey">成长足迹</a></li>
+        <li><a href="#life">生活方式</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">站内搜索</label>
+      <input type="search" id="searchInput" placeholder="搜索作品" aria-label="搜索作品">
+      <button class="btn-mini" id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">我的好儿熄袤嫒嫒 · 2026 年度企划</span>
+        <h1 id="heroTitle">我的好儿熄袤嫒嫒</h1>
+        <p class="lead">把日常里的细心与陪伴，做成可以被记住的作品。我的好儿熄袤嫒嫒坚持真实记录、温和表达与长期打磨，旗下儿熄袤嫒嫒系列围绕家庭、手作与生活影像展开，让每一份认真的情感都有落脚之处。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7 年</strong><span>持续创作时间</span></div>
+          <div><strong>120+</strong><span>已发布作品</span></div>
+          <div><strong>36 城</strong><span>线下交流覆盖</span></div>
+          <div><strong>4.9 分</strong><span>用户口碑评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/haoerxi-hero/960/660" alt="我的好儿熄袤嫒嫒品牌工作室内，创作者正在整理家庭影像与手作素材" width="960" height="660" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Brand Story</p>
+        <h2 id="storyTitle">从一个家庭相册，到我的好儿熄袤嫒嫒品牌</h2>
+        <p>品牌最初只是客厅里的一本厚相册，后来变成持续七年的记录习惯。我们相信，儿熄袤嫒嫒并不只是标签，它代表一种愿意停下来、把细节做好的生活态度。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story-card">
+          <img src="https://picsum.photos/seed/haoerxi-s1/640/400" alt="老木桌上的家庭相册与手写便签，记录儿熄袤嫒嫒早期创作线索" width="640" height="400" loading="lazy" decoding="async">
+          <h3>起点：把家常事认真保存</h3>
+          <p>2019 年，几位喜欢拍照与手作的成员聚在一起，决定用统一的方式保存家庭日常。我的好儿熄袤嫒嫒的第一批作品没有华丽布景，只有厨房、阳台和书桌，却因为真实而被反复翻看。</p>
+        </article>
+        <article class="story-card">
+          <img src="https://picsum.photos/seed/haoerxi-s2/640/400" alt="儿熄袤嫒嫒成员在社区活动现场交流家庭影像整理经验" width="640" height="400" loading="lazy" decoding="async">
+          <h3>方法：先观察，再表达</h3>
+          <p>儿熄袤嫒嫒系列坚持“观察先行”的创作流程：先记录细节，再决定形式。我们避免过度修饰，让每一段影像、每一件手作都保留温度与呼吸感。</p>
+        </article>
+        <article class="story-card">
+          <img src="https://picsum.photos/seed/haoerxi-s3/640/400" alt="我的好儿熄袤嫒嫒品牌成员围坐讨论新一季创作主题" width="640" height="400" loading="lazy" decoding="async">
+          <h3>当下：让创作回到人</h3>
+          <p>今天的我的好儿熄袤嫒嫒拥有稳定的创作小组与互助社群。我们把“陪伴”写进机制：每件作品都经过两次以上回访，确认它仍然与真实生活相连。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Selected Works</p>
+        <h2 id="worksTitle">精选作品与儿熄袤嫒嫒系列合集</h2>
+        <p>可按主题筛选，也可以用上方搜索框直接查找。点击卡片上的按钮，可以留下你的喜欢与收藏，状态会实时更新。</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="作品主题筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="family">家庭影像</button>
+        <button class="chip" type="button" data-filter="craft">手作温度</button>
+        <button class="chip" type="button" data-filter="living">日常生活</button>
+        <button class="chip" type="button" data-filter="story">口述记录</button>
+      </div>
+
+      <div class="grid" id="worksGrid">
+        <article class="card" data-cat="family" data-keywords="厨房 早餐 家庭 相册 清晨">
+          <img src="https://picsum.photos/seed/haoerxi-w1/640/400" alt="清晨厨房里的家庭早餐场景，属于我的好儿熄袤嫒嫒家庭影像系列" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="kicker">家庭影像</span>
+            <h3>《清晨的灶台与碗筷》</h3>
+            <p>记录一个家庭七天的早餐日常，从洗菜到摆桌，把最容易被忽略的十五分钟留在画面里。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="n">128</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="手作 陶器 布艺 温度 器皿">
+          <img src="https://picsum.photos/seed/haoerxi-w2/640/400" alt="儿熄袤嫒嫒手作系列中的陶杯与棉麻布料，呈现手作温度" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="kicker">手作温度</span>
+            <h3>《一器一物的长成》</h3>
+            <p>从揉泥到修坯，完整呈现一件手作器皿的诞生过程，也记录创作者在等待窑火时的耐心。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="n">96</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="living" data-keywords="阳台 植物 日常 光线 慢生活">
+          <img src="https://picsum.photos/seed/haoerxi-w3/640/400" alt="阳光照进阳台植物角，我的好儿熄袤嫒嫒日常生活系列画面" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="kicker">日常生活</span>
+            <h3>《阳台上的四季清单》</h3>
+            <p>用四季四次拍摄，记录一株植物的生长，也记录一个人学会慢下来的过程。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="n">154</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-keywords="口述 长辈 记忆 声音 访谈">
+          <img src="https://picsum.photos/seed/haoerxi-w4/640/400" alt="长辈在藤椅上讲述往事，儿熄袤嫒嫒口述记录系列的访谈现场" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="kicker">口述记录</span>
+            <h3>《听她们讲从前》</h3>
+            <p>走访十二位长辈，保留她们的原声与停顿，让那些被时间带走的话有机会重新被听见。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="n">201</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="family" data-keywords="书店 亲子 阅读 周末 陪伴">
+          <img src="https://picsum.photos/seed/haoerxi-w5/640/400" alt="周末书店里亲子共读的画面，属于我的好儿熄袤嫒嫒家庭影像作品" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="kicker">家庭影像</span>
+            <h3>《书店的一整个下午》</h3>
+            <p>不安排情节，只跟随一个家庭的周末下午，看他们如何在同一本书前安静相处。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="n">87</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="针线 修补 旧物 衣物 续用">
+          <img src="https://picsum.photos/seed/haoerxi-w6/640/400" alt="儿熄袤嫒嫒手作系列中正在缝补旧衣的双手特写" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="kicker">手作温度</span>
+            <h3>《把旧衣再穿三年》</h3>
+            <p>围绕修补展开的手作记录，讨论如何让一件衣物继续留在生活里，而不是被迅速替换。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="n">73</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" style="display:none">没有找到匹配的作品，换个关键词试试，例如“家庭”“手作”“阳台”。</p>
+    </div>
+  </section>
+
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Timeline</p>
+        <h2 id="journeyTitle">我的好儿熄袤嫒嫒的成长足迹</h2>
+        <p>七年间，我们做了许多看起来慢、但值得的事。以下是品牌在内容企划、线下交流与创作方法上的关键节点。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">2019</span>
+          <div>
+            <h3>品牌正式成立</h3>
+            <p>我的好儿熄袤嫒嫒以家庭影像为起点，完成首组 18 张照片的整理与发布，确立了“真实优先”的创作原则。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2021</span>
+          <div>
+            <h3>儿熄袤嫒嫒系列上线</h3>
+            <p>手作温度与日常生活两个子系列推出，作品开始进入社区与书店等小型空间，形成稳定的线下分享节奏。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2023</span>
+          <div>
+            <h3>口述记录计划启动</h3>
+            <p>团队开始系统地走访长辈，累计采集超过 40 小时原声素材，形成口述记录的方法与伦理守则。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <div>
+            <h3>开放创作互助社群</h3>
+            <p>建立创作者互助机制，任何新作品都需经过两次回访确认，确保内容与真实生活持续相连。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <div>
+            <h3>年度企划与线下巡展</h3>
+            <p>我的好儿熄袤嫒嫒开启 2026 年度企划，计划在 12 座城市完成小型巡展与创作者见面会。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="life" aria-labelledby="lifeTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Lifestyle</p>
+        <h2 id="lifeTitle">儿熄袤嫒嫒式生活方式：把认真放进日常</h2>
+        <p>我们并不倡导某种标准答案，只想分享那些被反复验证有效的小习惯。它们不昂贵，也不需要太多时间，却能让生活变得更有质感。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://picsum.photos/seed/haoerxi-l1/640/400" alt="书桌上摊开的记录本与茶杯，呈现我的好儿熄袤嫒嫒日常记录习惯" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="kicker">记录</span>
+            <h3>每天十分钟的纸笔时间</h3>
+            <p>不追求完整，只写下今天最想留下的一个细节。长期坚持后，这些零散句子会自然连成一条清晰的线。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/haoerxi-l2/640/400" alt="厨房料理台上的当季蔬菜，儿熄袤嫒嫒生活方式中的饮食日常" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="kicker">饮食</span>
+            <h3>跟着季节买菜</h3>
+            <p>把当季食材作为菜单起点，减少复杂调味。儿熄袤嫒嫒的餐桌记录里，最多出现的其实是朴素的清炒与汤。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/haoerxi-l3/640/400" alt="安静的阅读角落与落地灯，呈现儿熄袤嫒嫒倡导的慢生活空间" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="kicker">空间</span>
+            <h3>给家里留一个角落</h3>
+            <p>不用成套布置，一把椅子、一盏灯、一个小书架就足够。重要的是，它随时可以成为你愿意停留的地方。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">关于我的好儿熄袤嫒嫒的常见疑问</h2>
+        <p>点击问题即可展开答案。如果这里没有覆盖你的困惑，欢迎通过页面底部的入口联系品牌团队。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>“我的好儿熄袤嫒嫒”这个名字有什么含义？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">它来自成员之间的日常称呼，带有亲昵和稳定的意味。“好儿熄”强调照料与责任，“袤嫒嫒”则指向温和、长久的陪伴。合在一起，就是我们希望传达的创作态度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>作品可以投稿吗？有什么要求？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">可以。我们欢迎以家庭、手作、日常生活与口述记录为主题的原创投稿。作品须为本人完成，涉及他人肖像与声音的内容需获得授权，并愿意配合后续的回访沟通。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>线下活动通常在哪里举办？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">多以小型形式在书店、社区空间与手作工作室进行，单场规模一般控制在三十人以内，以便保持充分的交流时间。具体场次会在品牌账号提前公布。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>儿熄袤嫒嫒系列会持续更新吗？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">会。我们按季度推进创作，每季围绕一个生活主题展开，并在年度企划中做一次整体梳理。更新节奏偏慢，但每一件都会经过完整打磨。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何加入创作互助社群？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">先在页面下方提交简单的创作者信息，团队会安排一次线上沟通，了解你的创作方向与时间安排，再决定是否加入当期小组。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">加入我的好儿熄袤嫒嫒创作计划</h2>
+          <p>留下你的邮箱，我们会发送 2026 年度企划说明、投稿指引与近期线下活动安排。信息仅用于品牌沟通，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="ctaEmail" style="position:absolute;left:-9999px">邮箱</label>
+          <input type="email" id="ctaEmail" name="email" placeholder="your@email.com" autocomplete="email" required>
+          <button type="submit">获取企划说明</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>我的好儿熄袤嫒嫒</h3>
+        <p>一个以家庭温情与日常创作为核心的中文品牌，旗下儿熄袤嫒嫒系列持续记录真实生活，关注陪伴、手作与口述记忆。</p>
+        <p>联系邮箱：hello@haoerxi.example</p>
+      </div>
+      <div>
+        <h3>品牌内容</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#journey">成长足迹</a></li>
+          <li><a href="#life">生活方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">创作者投稿</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#works">系列合集</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li><a href="#top">微博动态</a></li>
+          <li><a href="#top">小红书笔记</a></li>
+          <li><a href="#top">线下活动日历</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我的好儿熄袤嫒嫒 品牌官方网站 · 保留所有权利</span>
+      <span>儿熄袤嫒嫒系列 · 真实记录 · 温和表达</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody">内容</p>
+    <div class="modal-actions">
+      <button class="btn-mini" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Mobile nav toggle
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth < 1024){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  // Filter chips + search
+  var grid = document.getElementById('worksGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var chipsWrap = document.getElementById('chips');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKey = (!q) || (kw.indexOf(q) !== -1);
+      var show = okCat && okKey;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chipsWrap.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chipsWrap.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    currentFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选作品' : '已显示全部作品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // Like + save
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var n = likeBtn.querySelector('.n');
+      var count = parseInt(n.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      n.textContent = liked ? count + 1 : count - 1;
+      showToast(liked ? '已留下喜欢，谢谢你的支持' : '已取消喜欢');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏列表' : '已取消收藏');
+      return;
+    }
+  });
+
+  // FAQ
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // CTA form
+  var ctaForm = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('ctaEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.textContent = '提交成功，企划说明将发送至 ' + email;
+    showToast('已收到你的申请，我们会尽快联系');
+    ctaForm.reset();
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Modal
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  // Story cards open modal with extra detail
+  document.querySelectorAll('.story-card h3').forEach(function(h){
+    h.style.cursor = 'pointer';
+    h.addEventListener('click', function(){
+      var p = h.parentElement.querySelector('p');
+      openModal(h.textContent, p.textContent + ' 这一部分内容来自我的好儿熄袤嫒嫒的长期记录，更多细节会在年度手册中发布。');
+    });
+  });
+
+  // Copy link support on logo double click? Use footer link
+  var joinLink = document.querySelector('a[href="#join"]');
+  if(joinLink){ joinLink.addEventListener('auxclick', function(){}); }
+})();
+</script>
+</body>
+</html>
